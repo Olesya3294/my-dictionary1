@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Blippo+Black&display=swap');
+
+.blippo-font {
+  font-family: 'Blippo', 'Blippo Black', fantasy, sans-serif;
+  font-weight: 900;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ffedd5 0%, #fed7aa 50%, #fdba74 100%);
+  min-height: 100vh;
+  color: #2d3748;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.delete-button {
+  background: #f87171;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: all 0.3s ease;
+}
+
+.delete-button:hover {
+  background: #ef4444;
+}
+
+/* Мобильные стили */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+  
+  .app-container {
+    overflow-x: hidden;
+  }
+  
+  .main-container {
+    padding: 1rem !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  
+  button, .nav-link, .folder-item, .flashcard {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  input, textarea, select {
+    font-size: 16px !important;
+  }
+  
+  * {
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 13px;
+  }
+}

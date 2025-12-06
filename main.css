@@ -1,0 +1,39 @@
+.main-container {
+  flex: 1;
+  padding: 1.5rem;
+  max-width: 100%;
+  margin: 0 auto;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.kitty-comic {
+  background: white;
+  border: 2px solid #f87171;
+  border-radius: 25px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  position: relative;
+  text-align: center;
+  word-break: break-word;
+}
+
+.kitty-comic::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 30px;
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 10px solid #f87171;
+}
+
+/* Мобильные стили */
+@media (min-width: 769px) {
+  .main-container {
+    padding: 2rem;
+    max-width: 1200px;
+  }
+}

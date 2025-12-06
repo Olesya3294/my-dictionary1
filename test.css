@@ -1,0 +1,122 @@
+.test-container {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+  max-width: 100%;
+  margin: 1rem auto;
+  text-align: center;
+  width: 100%;
+}
+
+.test-word {
+  font-size: 2rem;
+  color: #dc2626;
+  margin: 1.5rem 0;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  word-break: break-word;
+  padding: 0 1rem;
+}
+
+.test-input {
+  padding: 1rem;
+  font-size: 1.2rem;
+  border: 3px solid #e2e8f0;
+  border-radius: 15px;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+  background: #f7fafc;
+}
+
+.test-input.correct {
+  border-color: #16a34a;
+  background: #f0fff4;
+}
+
+.test-input.incorrect {
+  border-color: #f87171;
+  background: #fef2f2;
+}
+
+.test-button {
+  padding: 1rem 2rem;
+  background: #f87171;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 300px;
+}
+
+.test-button:hover {
+  background: #ef4444;
+}
+
+.test-progress {
+  color: #dc2626;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.comic-speech {
+  background: white;
+  border: 2px solid;
+  border-radius: 25px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  position: relative;
+  text-align: center;
+  word-break: break-word;
+}
+
+.comic-speech.correct {
+  border-color: #16a34a;
+  background: #f0fff4;
+}
+
+.comic-speech.incorrect {
+  border-color: #f87171;
+  background: #fef2f2;
+}
+
+/* Мобильные стили */
+@media (min-width: 769px) {
+  .test-container {
+    max-width: 600px;
+    padding: 3rem;
+  }
+  
+  .test-word {
+    font-size: 3rem;
+    min-height: 120px;
+  }
+  
+  .test-input {
+    font-size: 1.5rem;
+  }
+  
+  .test-button {
+    padding: 1rem 3rem;
+  }
+  
+  .test-progress {
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+  }
+}

@@ -1,0 +1,76 @@
+.rules-container {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+  max-width: 100%;
+  margin: 1rem auto;
+  width: 100%;
+}
+
+.rules-comic {
+  background: white;
+  border: 2px solid #f87171;
+  border-radius: 25px;
+  padding: 1.5rem;
+  margin: 2rem 0;
+  text-align: center;
+  position: relative;
+  word-break: break-word;
+}
+
+.rules-comic::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 30px;
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 10px solid #f87171;
+}
+
+.rule-card {
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+  padding: 1.5rem;
+  border-radius: 20px;
+  margin-bottom: 1.5rem;
+  border: none;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+.rule-title {
+  color: #dc2626;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  word-break: break-word;
+}
+
+.rule-content {
+  line-height: 1.6;
+  color: #4a5568;
+  font-size: 1rem;
+}
+
+/* Мобильные стили */
+@media (min-width: 769px) {
+  .rules-container {
+    max-width: 900px;
+    padding: 3rem;
+  }
+  
+  .rule-card {
+    padding: 2.5rem;
+  }
+  
+  .rule-title {
+    font-size: 1.8rem;
+  }
+  
+  .rule-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+}
